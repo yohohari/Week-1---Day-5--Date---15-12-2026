@@ -1,0 +1,34 @@
+EmployeeID,Name,City,Department,Salary,JoiningDate,Age,Gender,JoiningDate_Missing_Flag
+101,Arun Kumar,Chennai,Sales,45000,2024-01-15,28,Male,False
+102,Priya Sharma,Chennai,Hr,52000,2024-02-15,32,Female,False
+103,Rahul,Bangalore,It,65000,2024-10-03,29,Male,False
+104,Meena,Chennai,Finance,58000,2024-05-04,31,Female,False
+105,Karthik,Hyderabad,It,72000,2024-05-05,35,Male,False
+106,Divya,Mumbai,Marketing,48000,2024-12-06,27,Female,False
+107,Suresh,Chennai,Sales,53000,2024-07-20,41,Male,False
+108,Anitha,Bangalore,Hr,51000,2024-01-08,30,Female,False
+109,Vijay,Hyderabad,It,68000,2024-09-14,33,Male,False
+110,Nisha,Mumbai,Finance,61000,2024-09-10,31,Female,False
+111,Mohan,Chennai,Sales,47000,2024-11-11,26,Male,False
+112,Lakshmi,Bangalore,Marketing,49500,2024-03-12,29,Female,False
+113,Ajay,Hyderabad,It,53000,2025-01-17,38,Male,False
+114,Pooja,Chennai,Hr,54000,2025-02-21,34,Female,False
+115,Ramesh,Mumbai,Finance,59000,2025-08-03,45,Male,False
+116,Sneha,Bangalore,Sales,46500,2025-04-19,25,Female,False
+117,Gokul,Chennai,It,70000,2025-05-22,36,Male,False
+118,Farah,Hyderabad,Marketing,50500,2025-06-13,28,Female,False
+119,Manoj,Mumbai,Sales,45500,2025-07-07,39,Male,False
+120,Keerthi,Bangalore,Hr,53000,2025-08-16,27,Female,False
+123,Bala,Chennai,Sales,53000,2025-01-09,31,Male,False
+124,Kavya,Chennai,Marketing,49000,2025-12-10,26,Female,False
+125,Imran,Hyderabad,Sales,56000,2025-03-11,37,Male,False
+126,Geetha,Bangalore,Finance,62000,2024-01-15,42,Female,True
+127,Naveen,Mumbai,It,68000,2025-12-19,29,Male,False
+128,Sanjay,Chennai,Sales,46000,2026-05-01,31,Female,False
+129,Ritu,Bangalore,Hr,51500,2026-02-14,28,Female,False
+130,Deepak,Hyderabad,It,71000,2026-03-22,31,Male,False
+131,Harini,Chennai,Finance,60000,2026-10-04,33,Female,False
+132,Sathish,Mumbai,Sales,44000,2026-05-18,40,Male,False
+133,Monica,Bangalore,Marketing,50000,2026-06-25,27,Female,False
+134,Prakash,Hyderabad,It,69000,2026-07-30,36,Male,False
+135,Asha,Chennai,Hr,53500,2026-11-08,29,Female,False
